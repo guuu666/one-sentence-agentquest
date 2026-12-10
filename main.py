@@ -2,7 +2,7 @@ import os
 import sys
 from pathlib import Path
 
-TEXT = """Give every 7-day streak holder one monthly streak freeze, so a single missed day pauses instead of resetting the streak and more holders keep checking in toward the next milestone badge.
+TEXT = """Let three friends form a check-in squad where every day all three check in earns each of them double badge progress, so missing a day costs the whole squad and friends remind each other to return daily.
 """
 
 MAX_CHARS = 240
